@@ -1,16 +1,27 @@
-# hafp_app
+# Flutter Tutorial – Dice Roller
 
-A new Flutter project.
+A simple dice-rolling application built for learning purposes using Flutter.
+
+## Technologies
+- **Flutter** 3.32.8 (stable)
+- **Dart** 3.8.1
+- **DevTools** 2.45.1
+
+## Requirements
+- Installed Flutter SDK ([documentation](https://docs.flutter.dev/get-started/install))
+- Android Studio or VS Code with Flutter/Dart plugins
 
 ## Getting Started
+```bash
+flutter pub get
+flutter run
 
-This project is a starting point for a Flutter application.
+## Testing
+flutter analyze
+flutter test
 
-A few resources to get you started if this is your first Flutter project:
+# Android APK
+flutter build apk
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+# iOS (via Xcode, macOS only)
+flutter build ipa
